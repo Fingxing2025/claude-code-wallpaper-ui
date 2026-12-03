@@ -1,0 +1,4 @@
+# 引擎按本机 Claude Code 版本生成的类型，别处会重新生成
+.claude-plugin/types/
+__pycache__/
+*.pyc

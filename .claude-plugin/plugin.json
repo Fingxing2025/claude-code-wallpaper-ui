@@ -1,0 +1,6 @@
+{
+  "name": "wallpaper-ui",
+  "version": "0.2.0",
+  "description": "Claude Code 的欢迎卡片、状态栏、工具行、代码块和整套终端配色，全部跟随壁纸色（Linux 壁纸画廊或 Mac 桌面壁纸）",
+  "types": "./types/index.d.ts"
+}
